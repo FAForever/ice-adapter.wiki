@@ -12,6 +12,4 @@ If more than one players are connected, your peer should show up as a group box 
 
 Once you are connected to the peer, there should be address entries (5) and the measured connection time is shown (6). There's also some statistics on the ping (7).
 
-For debugging, the testclient shows the gathered SDP from the peer (8), the log of the ICE-Adapter (9) and the log of the client (10).
-
-May the ICE connection be with you!
+For debugging, the testclient shows the gathered SDP from the peer (8), the log of the ice-adapter (9) and the log of the client (10).
