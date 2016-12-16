@@ -4,7 +4,7 @@ It mimics the FA client and game by using the ice-adapter for establishing a con
 Once connected to a peer it sends PING messages (0.1s interval) through the same channel as the game does.
 [[https://github.com/FAForever/ice-adapter/blob/master/test/Testclient.png|alt=Testclient]]
 
-First you need to [download faf-ice-testclient.exe](https://github.com/FAForever/ice-adapter/releases/download/v3.0.0/faf-ice-testclient.exe) and [faf-ice-adapter.exe](https://github.com/FAForever/ice-adapter/releases/download/v3.0.0/faf-ice-adapter.exe) to the same folder.
+First you need to [download faf-ice-testclient.exe](https://github.com/FAForever/ice-adapter/releases/download/v3.0.1/faf-ice-testclient.exe) and [faf-ice-adapter.exe](https://github.com/FAForever/ice-adapter/releases/download/v3.0.1/faf-ice-adapter.exe) to the same folder.
 Now make sure that you are connected to the internet before starting `faf-ice-testclient.exe`.
 
 After starting `faf-ice-testclient.exe` make sure that "My ID:" (4) shows a username. "Textlabel" means you are not connected to the internet or can't reach the server at `fafsdp.erreich.bar:54321`.
