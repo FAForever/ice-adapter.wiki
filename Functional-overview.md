@@ -2,7 +2,7 @@
 
 The ice-adapter will replace a major part of the whole networking the client currently does: [see Downlord's great networking diagram](https://github.com/FAForever/downlords-faf-client/wiki/Application-Design#connection-overview).
 
-It will replace the connections peer <-> game. Each peer connection will be established using [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment).
+It will replace the connections peer <-> game. Each peer connection will be established using [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) instead.
 
 ## Part 1: The client connection
 The ICE adapter opens a TCP server for the client with bi-directional [JSON RPC Protocol](http://www.jsonrpc.org/specification). All JSON commands are newline terminated. The current protocol is [specified here](https://github.com/FAForever/ice-adapter/#jsonrpc-protocol), while the ice-adapter -> client notifications will probably change/evolve.
