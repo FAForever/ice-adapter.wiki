@@ -15,6 +15,6 @@ So I decided to create a testclient, based on Qt/C++ and a corresponding testser
 ## Trying libsourcey/webrtc
 Then [libsourcey](https://github.com/sourcey/libsourcey) whose ICE implementation is just a wrapper around webrtc. A lot of effort was spent on [building webrtc](https://github.com/muellni/webrtc), but the libsourcey test program had some runtime error at the end, trying to create an audio device. This was around 10/01/2017.
 
-## Nodejs implementation
+# Nodejs implementation
 Some discussion in [#ice-development](https://faforever.slack.com/messages/ice-development/) let to the idea of trying out webrtc in nodejs, so I started an implementation around 16/01/2017. The current source is [in the nodejs branch](https://github.com/FAForever/ice-adapter/commits/nodejs).
 
