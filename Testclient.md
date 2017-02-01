@@ -12,6 +12,8 @@ Once connected to a peer it sends PING messages (0.1s interval) through the same
 4. Once joined, all peers in the list [11] should become connected/completed with a green color in the Connection column and a ping.
 
 ##Reference
-[7] Makes you leave a game
-[9] Lets you save the log files, in case a developer requests them
-[10] Lets you filter candidates from your peers. Only checked types will be forwarded to the local ice-adapter.
+* [7] Makes you leave a game
+* [9] Lets you save the log files, in case a developer requests them
+* [10] Lets you filter candidates from your peers. Only checked types will be forwarded to the local ice-adapter.
+* [12] The details page shows the selected candidate, the final chosen connection.
+* [13] Shows you a list off all candidates you received for the selected peer. If some are filtered [10], they're highlighted red
