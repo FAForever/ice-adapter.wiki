@@ -5,7 +5,7 @@ Once connected to a peer it sends PING messages (0.1s interval) through the same
 [[https://github.com/FAForever/ice-adapter/blob/master/testclient/Testclient.png|alt=Testclient]]
 
 ##Usage
-1. [Download the archive](https://github.com/FAForever/ice-adapter/releases/download/v5.1.0/faf-ice-adapter.zip), extract and run `faf-ice-testclient.exe`
+1. [Download the archive](https://github.com/FAForever/ice-adapter/releases/download/v5.1.2/faf-ice-adapter.zip), extract and run `faf-ice-testclient.exe`
 2. Enter your login name [1] and click Connect [2] to connect to the server. Once connected you see your assigned login at [4].
 3. Click start [5] to start the ice-adapter
 4. Now you can either host a game [6] or join a game by clicking on the hosts name in the list [8].
