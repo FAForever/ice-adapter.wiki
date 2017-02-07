@@ -9,4 +9,19 @@ I decided to use a [CMake superbuild project](https://github.com/aisouard/libweb
 * Universal Windows Apps Development Tools > Tools
 * Universal Windows Apps Development Tools > Windows 10 SDK (some latest version)
 
-Install [CMake](https://cmake.org/download/) and [Ninja](https://github.com/ninja-build/ninja/releases) (just copy `ninja.exe` to PATH, e.g. to `C:\Windows`)
+Install [CMake](https://cmake.org/download/), [Git](https://git-scm.com/download/win) and [Ninja](https://github.com/ninja-build/ninja/releases) (just copy `ninja.exe` to PATH, e.g. to `C:\Windows`)
+
+Then open a Visual Studio x86 native command prompt and run
+```
+git clone https://github.com/FAForever/libwebrtc.git
+cd libwebrtc
+git submodule init
+git submodule update
+mkdir out
+cd out
+cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DTARGET_CPU=x86 ..
+ninja
+ninja package
+```
+This should create a `libwebrtc-1.0.1-nodewrtc-win-x86.7z` file which you can now use to build node-webrtc.
+
