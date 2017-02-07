@@ -9,5 +9,4 @@ I decided to use a [CMake superbuild project](https://github.com/aisouard/libweb
 * Universal Windows Apps Development Tools > Tools
 * Universal Windows Apps Development Tools > Windows 10 SDK (some latest version)
 
-Install (CMake)[https://cmake.org/download/] and (Ninja)[https://github.com/ninja-build/ninja/releases]
-(just copy ninja.exe to PATH, e.g. to C:\Windows)
+Install (CMake)[https://cmake.org/download/] and (Ninja)[https://github.com/ninja-build/ninja/releases] (just copy `ninja.exe` to PATH, e.g. to `C:\Windows`)
