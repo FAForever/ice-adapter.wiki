@@ -34,7 +34,7 @@ This should create a `libwebrtc-1.0.1-nodewrtc-win-x86.7z` file similar to [this
 First [install nodejs](https://nodejs.org/dist/v7.5.0/node-v7.5.0-x64.msi).
 As [described here](https://github.com/js-platform/node-webrtc/wiki/Building) you do 
 ```
-git clone https://github.com/js-platform/node-webrtc.git
+git clone https://github.com/FAForever/node-webrtc.git
 ```
 Then copy the content of the libwebrtc archive to `node-webrtc/third_party/webrtc/`. Inside `node-webrtc` run
 ```
