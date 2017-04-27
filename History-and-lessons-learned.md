@@ -27,7 +27,7 @@ Currently it looks like the ice-adapter will be released based on nodejs.
 For the record: There's also a [go binding](https://github.com/keroserene/go-webrtc) of webrtc. 
 My initial test with getting the chat demo to run was working well.
 
-Go has the benefit of having much easier build in distribution methods. I was able to produce an exectuable of the chat demo with 12 MB in size and only a few commands:
+Go has the benefit of having much easier built-in distribution methods. I was able to produce an exectuable of the chat demo with 12 MB in size and only a few commands:
 ```
 > sudo pacman -S go #install go for your OS
 > mkdir -p $HOME/go/src/github.com/keroserene
