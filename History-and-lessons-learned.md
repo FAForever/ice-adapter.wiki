@@ -18,6 +18,41 @@ Around 06/12/2016 I decided to create a testclient, based on Qt/C++ and a corres
 Then [libsourcey](https://github.com/sourcey/libsourcey) whose ICE implementation is just a wrapper around webrtc. A lot of effort was spent on [building webrtc](https://github.com/muellni/webrtc), but the libsourcey test program had some runtime error at the end, trying to create an audio device. This was around 10/01/2017.
 
 # Nodejs implementation
-Some discussion in [#ice-development](https://faforever.slack.com/messages/ice-development/) let to the idea of trying out webrtc in nodejs, so I started an implementation around 16/01/2017. The current source is [in the nodejs branch](https://github.com/FAForever/ice-adapter/commits/nodejs).
-Currently I develop with the C++ testclient which starts the nodejs ice-adapter and tests peer connections. 
+Some discussion in [#ice-development](https://faforever.slack.com/messages/ice-development/) let to the idea of trying out webrtc in nodejs, so I started an implementation around 16/01/2017. 
+This implementation turned out to work much better than the libnice based one.
+
+Currently it looks like the ice-adapter will be released based on nodejs.
+
+# Go implementation
+For the record: There's also a [go binding](https://github.com/keroserene/go-webrtc) of webrtc. 
+My initial test with getting the chat demo to run was working well.
+
+Go has the benefit of having much easier build in distribution methods. I was able to produce an exectuable of the chat demo with 12 MB in size and only a few commands:
+```
+> sudo pacman -S go #install go for your OS
+> mkdir -p $HOME/go/src/github.com/keroserene
+> cd $HOME/go/src/github.com/keroserene
+> git clone https://github.com/keroserene/go-webrtc
+> cd go-webrtc #this folder somehow needs to be located at $HOME/go/src/github.com/keroserene/go-webrtc
+> go install
+> go build ./demo/chat/chat.go
+> strip -s ./chat
+> ls -sh ./chat
+12M ./chat
+> ldd ./chat #these are basically the libs webrtc links dynamically
+linux-vdso.so.1 (0x00007ffd629a0000)
+libdl.so.2 => /usr/lib/libdl.so.2 (0x00007ff074476000)
+libX11.so.6 => /usr/lib/libX11.so.6 (0x00007ff074137000)
+librt.so.1 => /usr/lib/librt.so.1 (0x00007ff073f2f000)
+libpthread.so.0 => /usr/lib/libpthread.so.0 (0x00007ff073d11000)
+libstdc++.so.6 => /usr/lib/libstdc++.so.6 (0x00007ff073989000)
+libm.so.6 => /usr/lib/libm.so.6 (0x00007ff073676000)
+libgcc_s.so.1 => /usr/lib/libgcc_s.so.1 (0x00007ff07345f000)
+libc.so.6 => /usr/lib/libc.so.6 (0x00007ff0730bb000)
+/lib64/ld-linux-x86-64.so.2 (0x00007ff07467a000)
+libxcb.so.1 => /usr/lib/libxcb.so.1 (0x00007ff072e92000)
+libXau.so.6 => /usr/lib/libXau.so.6 (0x00007ff072c8e000)
+libXdmcp.so.6 => /usr/lib/libXdmcp.so.6 (0x00007ff072a88000)
+
+```
 
