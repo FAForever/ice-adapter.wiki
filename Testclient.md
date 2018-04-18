@@ -2,7 +2,7 @@ The testclient is independent from the FAF client and server.
 
 It mimics the FA client and game by using the ice-adapter for establishing a connection to N peers within a game.
 Once connected to a peer it sends PING messages (0.1s interval) through the same channel as the game does.
-[[https://github.com/FAForever/ice-adapter/blob/master/testclient/Testclient.png|alt=Testclient]]
+[[https://github.com/FAForever/ice-adapter/blob/master/legacy_testclient/Testclient.png|alt=Testclient]]
 
 ##Usage
 1. [Download the archive](https://github.com/FAForever/ice-adapter/releases/download/v5.1.2/faf-ice-adapter.zip), extract and run `faf-ice-testclient.exe`
